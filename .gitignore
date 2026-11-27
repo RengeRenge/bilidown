@@ -1,1 +1,4 @@
 .idea
+.mcp_deps
+__pycache__
+*.pyc
